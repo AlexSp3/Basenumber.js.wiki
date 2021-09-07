@@ -64,21 +64,21 @@ Result with **10** decimals of precision:
 //__Operation_____________________________|___Time (ms)____
 
 Base("1e+5").pow(1.9)                     //     8
-Base("1e+100").pow(1.9)                   //     60
+Base("1e+100").pow(1.9)                   //    60
 Base("1e+1000").pow(1.9)                  //     Error: recision limit exceded
 ```
 Result with **100** decimals of precision:
 ```Javascript
 //__Operation_____________________________|___Time (ms)____
 
-Base("1e+5").pow(1.9)                     //     16
-Base("1e+100").pow(1.9)                   //     90
+Base("1e+5").pow(1.9)                     //    16
+Base("1e+100").pow(1.9)                   //    90
 Base("1e+1000").pow(1.9)                  //     Error: recision limit exceded
 ```
 Result with **1000** decimals of precision:
 ```Javascript
 //__Operation_____________________________|___Time (ms)____
 
-Base("1e+5").pow(1.9)                     //     370
+Base("1e+5").pow(1.9)                     //   370
 Base("1e+100").pow(1.9)                   //     Error: recision limit exceded
 ```
