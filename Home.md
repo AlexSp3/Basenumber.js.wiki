@@ -23,7 +23,7 @@
    - [`ceil()`](#ceil)
    - [`floor()`](#floor)
    - [`clamp()`](#clamp)
-   - [`toExp()`](#toExp)
+   - [`toExponential()` / `toExp()`](#toExponential--toexp)
    - [`neg()`](#neg)
    - [`toIEEE754()`](#toIEEE754-floating-point-representation)
 - [Math Operations](#math-operations)
@@ -41,6 +41,15 @@
    - [`cos()`](#cos)
    - [`sin()`](#sin)
    - [`tan()`](#tan)
+   - [`acos()`](#acos)
+   - [`asin()`](#asin)
+   - [`atan()`](#atan)
+   - [`cosh()`](#cosh)
+   - [`sinh()`](#sinh)
+   - [`tanh()`](#tanh)
+   - [`acosh()`](#acosh)
+   - [`asinh()`](#asinh)
+   - [`atanh()`](#atanh)
    - [`fact()`](#fact)
 - [Chaining methods](#chaining-methods)
 - [`clone()`](#clone)
@@ -354,14 +363,20 @@ min = Base(100)
 max = Base(150)
 x.clamp(min, max).valueOf()    // '100'
 ```
-### `toExp()`
-Returns a string representing the value of the instance rounded in exponential notation.
+### `toExponential()` / `toExp()`
+| Argument     | Type                     | Detail   |
+| ---          | ---                      | ---      | 
+| `precision`  | String / Number          | Optional |
+Returns a string representing the value of the instance rounded in exponential notation. Specify the number of digit after comma as an argument `precision`. By default `precision` is equal to the number of digits that are necessary to represent the number accurately.
 ```JavaScript
 dec = Base(9876.54321)
 hex = Base("0.0f4ee21", 16)
 
 dec.toExp()                          // '9.87654321 e+3'
+dec.toExp(3)                         // '9.876 e+3'
+dec.toExp(15)                        // '9.876543210000000 e+3'
 hex.toExp()                          // 'f.4ee21 e-2'
+hex.toExp(2)                         // 'f.4e e-2'
 ```
 ### `neg()`
 Returns a new BaseNumber with the opposite value of the instance:
@@ -530,6 +545,42 @@ x.tan().valueOf();             // 'NaN'
 y = Base(0);
 y.tan().valueOf();             // '0'
 ```
+### `cosh()`
+Returns a new BaseNumber whose value is the inverse cosine of the instance.
+
+The argument range is **[-1, 1]**, else returns `NaN`.
+The result would depend of the angle unit, see [`setAngle()`](#setAngle).
+```JavaScript
+x = Base(90)
+x.cos().valueOf();             // '0' 
+
+y = Base(0);
+y.cos().valueOf();             // '1'
+```
+### `sinh()`
+Returns a new BaseNumber whose value is the inverse sine of the instance.
+
+The argument range is **[-1, 1]**, else returns `NaN`.
+The result would depend of the angle unit, see [`setAngle()`](#setAngle).
+```JavaScript
+x = Base(90)
+x.sin().valueOf();             // '1' 
+
+y = Base(0);
+y.sin().valueOf();             // '0'
+```
+### `tanh()`
+Returns a new BaseNumber whose value is the inverse tangent of the instance.
+
+The argument range is **[-Infinity, Infinity]**.
+The result would depend of the angle unit, see [`setAngle()`](#setAngle).
+```JavaScript
+x = Base(90)
+x.tan().valueOf();             // 'NaN' 
+
+y = Base(0);
+y.tan().valueOf();             // '0'
+```
 ### `fact()`
 Returns a new BaseNumber whose value is the factorial value of the instance.
 If the number is a float, it would be truncated to ist integer part
@@ -543,35 +594,44 @@ y.fact().valueOf();             // '24'
 ```
 ## Chaining methods
 BaseNumber.js allows user to chain math and other operators that return a BaseNumber. The list of operators that can be chained is the following:
-- [`newValue()`)](#newValue)
-- [`round()`](#round)
-- [`trunc()`](#trunc)
-- [`clamp()`](#clamp)
-- [`abs()`](#abs)
-- [`neg()`](#neg)
-- [`floor()`](#floor)
-- [`ceil()`](#ceil)
-- [`toBase()`](#toBase)
-- [`toDec()`](#toDec)
-- [`toHex()`](#toHex)
-- [`toBin()`](#toBin)
-- [`toOct()`](#toOct)
-- [`add()`](#add)
-- [`subtract()`](#subtract)
-- [`multiply()`](#multiply)
-- [`divide()`](#divide)
-- [`pow()`](#pow)
-- [`root()`](#root)
-- [`sqrt()`](#sqrt)
-- [`cbrt()`](#cbrt)
-- [`exp()`](#exp)
-- [`log()`](#log)
-- [`ln()`](#ln)
-- [`cos()`](#cos)
-- [`sin()`](#sin)
-- [`tan()`](#tan)
-- [`fact()`](#fact)
-- [`clone()`](#clone)
+* [`newValue()`)](#newValue)
+* [`round()`](#round)
+* [`trunc()`](#trunc)
+* [`clamp()`](#clamp)
+* [`abs()`](#abs)
+* [`neg()`](#neg)
+* [`floor()`](#floor)
+* [`ceil()`](#ceil)
+* [`toBase()`](#toBase)
+* [`toDec()`](#toDec)
+* [`toHex()`](#toHex)
+* [`toBin()`](#toBin)
+* [`toOct()`](#toOct)
+* [`add()`](#add)
+* [`subtract()`](#subtract)
+* [`multiply()`](#multiply)
+* [`divide()`](#divide)
+* [`pow()`](#pow)
+* [`root()`](#root)
+* [`sqrt()`](#sqrt)
+* [`cbrt()`](#cbrt)
+* [`exp()`](#exp)
+* [`log()`](#log)
+* [`ln()`](#ln)
+* [`cos()`](#cos)
+* [`sin()`](#sin)
+* [`tan()`](#tan)
+* [`acos()`](#acos)
+* [`asin()`](#asin)
+* [`atan()`](#atan)
+* [`cosh()`](#cosh)
+* [`sinh()`](#sinh)
+* [`tanh()`](#tanh)
+* [`acosh()`](#acosh)
+* [`asinh()`](#asinh)
+* [`atanh()`](#atanh)
+* [`fact()`](#fact)
+* [`clone()`](#clone)
 
 E.g:
 ```JavaScript
