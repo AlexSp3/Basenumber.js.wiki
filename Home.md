@@ -44,12 +44,6 @@
    - [`acos()`](#acos)
    - [`asin()`](#asin)
    - [`atan()`](#atan)
-   - [`cosh()`](#cosh)
-   - [`sinh()`](#sinh)
-   - [`tanh()`](#tanh)
-   - [`acosh()`](#acosh)
-   - [`asinh()`](#asinh)
-   - [`atanh()`](#atanh)
    - [`fact()`](#fact)
 - [Chaining methods](#chaining-methods)
 - [`clone()`](#clone)
@@ -540,46 +534,46 @@ Returns a new BaseNumber whose value is the tangent of the instance.
 The operation would depend of the angle unit, see [`setAngle()`](#setAngle).
 ```JavaScript
 x = Base(90)
-x.tan().valueOf();             // 'NaN' 
+x.tan().valueOf();             // 'Infinity' 
 
 y = Base(0);
 y.tan().valueOf();             // '0'
 ```
-### `cosh()`
+### `acos()`
 Returns a new BaseNumber whose value is the inverse cosine of the instance.
 
 The argument range is **[-1, 1]**, else returns `NaN`.
 The result would depend of the angle unit, see [`setAngle()`](#setAngle).
 ```JavaScript
-x = Base(90)
-x.cos().valueOf();             // '0' 
+x = Base(1)
+x.acos().valueOf();             // '0' 
 
 y = Base(0);
-y.cos().valueOf();             // '1'
+y.acos().valueOf();             // '90'
 ```
-### `sinh()`
+### `asin()`
 Returns a new BaseNumber whose value is the inverse sine of the instance.
 
 The argument range is **[-1, 1]**, else returns `NaN`.
 The result would depend of the angle unit, see [`setAngle()`](#setAngle).
 ```JavaScript
-x = Base(90)
-x.sin().valueOf();             // '1' 
+x = Base(1)
+x.asin().valueOf();             // '90' 
 
 y = Base(0);
-y.sin().valueOf();             // '0'
+y.asin().valueOf();             // '0'
 ```
-### `tanh()`
+### `atan()`
 Returns a new BaseNumber whose value is the inverse tangent of the instance.
 
 The argument range is **[-Infinity, Infinity]**.
 The result would depend of the angle unit, see [`setAngle()`](#setAngle).
 ```JavaScript
-x = Base(90)
-x.tan().valueOf();             // 'NaN' 
+x = Base(1)
+x.atan().valueOf();             // '45' 
 
 y = Base(0);
-y.tan().valueOf();             // '0'
+y.atan().valueOf();             // '0'
 ```
 ### `fact()`
 Returns a new BaseNumber whose value is the factorial value of the instance.
@@ -624,12 +618,6 @@ BaseNumber.js allows user to chain math and other operators that return a BaseNu
 * [`acos()`](#acos)
 * [`asin()`](#asin)
 * [`atan()`](#atan)
-* [`cosh()`](#cosh)
-* [`sinh()`](#sinh)
-* [`tanh()`](#tanh)
-* [`acosh()`](#acosh)
-* [`asinh()`](#asinh)
-* [`atanh()`](#atanh)
 * [`fact()`](#fact)
 * [`clone()`](#clone)
 
