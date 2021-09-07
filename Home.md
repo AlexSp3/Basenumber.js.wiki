@@ -1,67 +1,67 @@
 ![basenumber.js](https://github.com/alexpalapine2003/BaseNumber/blob/main/img/logo.png)
 
-- [Create a BaseNumber object](README.md/#create-a-basenumber-object)
-   - [Signed numbers](README.md/#signed-numbers)
-   - [Scientific notation](README.md/#scientific-notation)
-   - [`valueOf()`](README.md/#valueOf)
-   - [`toString()`](README.md/#toString)
-   - [`toNumber()`](README.md/#toNumber)
-   - [`base()`](README.md/#base)
-   - [`sign()`](README.md/#sign)
-   - [`newValue()`](README.md/#newValue)
-   - [`toBase()`](README.md/#toBase)
-   - [`toDec()`](README.md/#toDec)
-   - [`toHex()`](README.md/#toHex)
-   - [`toOct()`](README.md/#toOct)
-   - [`toBin()`](README.md/#toBin)
-   - [`trunc()`](README.md/#trunc)
-   - [`round()`](README.md/#round)
-   - [`toFixed()`](README.md/#toFixed)
-   - [`toPrecision()`](README.md/#toPrecision)
-   - [`toSignificantDigits()` / `toSD()`](README.md/#tosignificantdigits--tosd)
-   - [`abs()`](README.md/#abs)
-   - [`ceil()`](README.md/#ceil)
-   - [`floor()`](README.md/#floor)
-   - [`clamp()`](README.md/#clamp)
-   - [`toExp()`](README.md/#toExp)
-   - [`neg()`](README.md/#neg)
-   - [`toIEEE754()`](README.md/#toIEEE754-floating-point-representation)
-- [Math Operations](README.md/#math-operations)
-   - [`add()`](README.md/#addition)
-   - [`subtract()`](README.md/#subtract)
-   - [`multiply()`](README.md/#multiply)
-   - [`divide()`](README.md/#divide) 
-   - [`power()`](README.md/#power)
-   - [`root()`](README.md/#root)
-   - [`sqrt()`](README.md/#sqrt)
-   - [`cbrt()`](README.md/#cbrt)
-   - [`exp()`](README.md/#exp)
-   - [`log()`](README.md/#log)
-   - [`ln()`](README.md/#ln)
-   - [`cos()`](README.md/#cos)
-   - [`sin()`](README.md/#sin)
-   - [`tan()`](README.md/#tan)
-   - [`fact()`](README.md/#fact)
-- [Chaining methods](README.md/#chaining-methods)
-- [`clone()`](README.md/#clone)
-- [Comparing numbers](README.md/#comparing-numbers)   
-   - [`equalTo()`](README.md/#equalTo)
-   - [`higherThan()`](README.md/#higherThan)
-   - [`lowerThan()`](README.md/#lowerThan)
-   - [`isNeg()`](README.md/#isNeg)
-   - [`isPos()`](README.md/#isPos)
-   - [`isInt()`](README.md/#isInt)
-   - [`isFloat()`](README.md/#isFloat)
-   - [`isZero()`](README.md/#isZero)
-   - [`isNaN()`](README.md/#isNaN)
-   - [`isFinite()`](README.md/#isFinite)
-   - [`isBase()`](README.md/#isBase)
-- [Configuration of the library](README.md/#Configuration-of-the-library) 
-   - [`setDecimals()`](README.md/#setDecimals)
-   - [`setAngle()`](README.md/#setAngle)
-   - [`noConflict()`](README.md/#noConflict)
-- [Constants](README.md/#constants)   
-- [Special values](README.md/#special-values)   
+- [Create a BaseNumber object](#create-a-basenumber-object)
+   - [Signed numbers](#signed-numbers)
+   - [Scientific notation](#scientific-notation)
+   - [`valueOf()`](#valueOf)
+   - [`toString()`](#toString)
+   - [`toNumber()`](#toNumber)
+   - [`base()`](#base)
+   - [`sign()`](#sign)
+   - [`newValue()`](#newValue)
+   - [`toBase()`](#toBase)
+   - [`toDec()`](#toDec)
+   - [`toHex()`](#toHex)
+   - [`toOct()`](#toOct)
+   - [`toBin()`](#toBin)
+   - [`trunc()`](#trunc)
+   - [`round()`](#round)
+   - [`toFixed()`](#toFixed)
+   - [`toPrecision()`](#toPrecision)
+   - [`toSignificantDigits()` / `toSD()`](#tosignificantdigits--tosd)
+   - [`abs()`](#abs)
+   - [`ceil()`](#ceil)
+   - [`floor()`](#floor)
+   - [`clamp()`](#clamp)
+   - [`toExp()`](#toExp)
+   - [`neg()`](#neg)
+   - [`toIEEE754()`](#toIEEE754-floating-point-representation)
+- [Math Operations](#math-operations)
+   - [`add()`](#addition)
+   - [`subtract()`](#subtract)
+   - [`multiply()`](#multiply)
+   - [`divide()`](#divide) 
+   - [`power()`](#power)
+   - [`root()`](#root)
+   - [`sqrt()`](#sqrt)
+   - [`cbrt()`](#cbrt)
+   - [`exp()`](#exp)
+   - [`log()`](#log)
+   - [`ln()`](#ln)
+   - [`cos()`](#cos)
+   - [`sin()`](#sin)
+   - [`tan()`](#tan)
+   - [`fact()`](#fact)
+- [Chaining methods](#chaining-methods)
+- [`clone()`](#clone)
+- [Comparing numbers](#comparing-numbers)   
+   - [`equalTo()`](#equalTo)
+   - [`higherThan()`](#higherThan)
+   - [`lowerThan()`](#lowerThan)
+   - [`isNeg()`](#isNeg)
+   - [`isPos()`](#isPos)
+   - [`isInt()`](#isInt)
+   - [`isFloat()`](#isFloat)
+   - [`isZero()`](#isZero)
+   - [`isNaN()`](#isNaN)
+   - [`isFinite()`](#isFinite)
+   - [`isBase()`](#isBase)
+- [Configuration of the library](#Configuration-of-the-library) 
+   - [`setDecimals()`](#setDecimals)
+   - [`setAngle()`](#setAngle)
+   - [`noConflict()`](#noConflict)
+- [Constants](#constants)   
+- [Special values](#special-values)   
 ---
 ## Create a BaseNumber object:
 Let´s start creating our first BaseNumber. The constructor uses two arguments (last optional) to build the instance:
@@ -118,7 +118,7 @@ Base(Infinity).valueOf()  // "Infinity"
 Base(NaN).valueOf()       // "NaN"
 ```
 ### `toString()`
-Same as [`valueOf()`](README.md/#valueOf) but [0](README.md/#special-values) is not signed:
+Same as [`valueOf()`](#valueOf) but [0](#special-values) is not signed:
 ```JavaScript
 x = Base(-0);
 y = Base(0);
@@ -262,8 +262,8 @@ Returns a string showing the number with `precision` decimals.
 ```JavaScript
 dec.toFixed(precision[, exclusive]);
 ```
-`precision` argument must be higher or equal to 0 to avoid errors. If `precision` arg. is omitted, it would returns the same as [valueOf()](README.md/#valueOf).
-`exclusive` argument allows user to decide how to round the middle number between 0 and the base, see [round()](README.md/#round) for more info about this parameter.
+`precision` argument must be higher or equal to 0 to avoid errors. If `precision` arg. is omitted, it would returns the same as [valueOf()](#valueOf).
+`exclusive` argument allows user to decide how to round the middle number between 0 and the base, see [round()](#round) for more info about this parameter.
 ```JavaScript
 
 x = Base("4.5394")
@@ -282,8 +282,8 @@ Returns a string showing the number rounded with `precision` digits.
 ```JavaScript
 dec.toPrecision(precision[, exclusive]);
 ```
-`precision` argument must be higher than 0 to avoid errors. If `precision` arg. is omitted, it would returns the same as [valueOf()](README.md/#valueOf). If `precision` is less than the number of digits necessary to represent the integer part of the value in normal notation, then exponential notation is used.
-`exclusive` argument allows user to decide how to round the middle number between 0 and the base, see [round()](README.md/#round) for more info about this parameter.
+`precision` argument must be higher than 0 to avoid errors. If `precision` arg. is omitted, it would returns the same as [valueOf()](#valueOf). If `precision` is less than the number of digits necessary to represent the integer part of the value in normal notation, then exponential notation is used.
+`exclusive` argument allows user to decide how to round the middle number between 0 and the base, see [round()](#round) for more info about this parameter.
 ```JavaScript
 
 x = Base("4765456.5394")
@@ -302,8 +302,8 @@ Returns a new BaseNumber whose value is the value of this instance rounded to `p
 ```JavaScript
 dec.toSignificantDigits(precision[, exclusive]);
 ```
-`precision` argument must be higher than 0 to avoid errors. If `precision` arg. is omitted, it would returns the same as [valueOf()](README.md/#valueOf).
-`exclusive` argument allows user to decide how to round the middle number between 0 and the base, see [round()](README.md/#round) for more info about this parameter.
+`precision` argument must be higher than 0 to avoid errors. If `precision` arg. is omitted, it would returns the same as [valueOf()](#valueOf).
+`exclusive` argument allows user to decide how to round the middle number between 0 and the base, see [round()](#round) for more info about this parameter.
 ```JavaScript
 dec = Base(9876.54321)
 
@@ -318,7 +318,7 @@ dec = Base(-99);
 dec.abs().valueOf()       // '99'
 ```
 ### `ceil()`
-Returns a new BaseNumber whose value is the value of the instance rounded to a whole number in the direction of positive [Infinity](README.md/#special-values).
+Returns a new BaseNumber whose value is the value of the instance rounded to a whole number in the direction of positive [Infinity](#special-values).
 ```JavaScript
 x = Base(1.3)
 x.ceil().valueOf()        // '2'
@@ -330,7 +330,7 @@ z = Base("7a.2", 16)
 z.ceil().valueOf()        // '7b'
 ```
 ### `floor()`
-Returns a new BaseNumber whose value is the value of the instance rounded to a whole number in the direction of negative [Infinity](README.md/#special-values).
+Returns a new BaseNumber whose value is the value of the instance rounded to a whole number in the direction of negative [Infinity](#special-values).
 ```JavaScript
 x = Base(1.3)
 x.ceil().valueOf()        // '1'
@@ -417,7 +417,7 @@ dec.add(77);     // Base by default is 10
 
 dec.add(77, 8);  // Base is 8
 ```
-Since the return value of the math functions is the modified instance, in order to take the value you need to add the [valueOf()](README.md/#valueOf) method at the end of the operation.
+Since the return value of the math functions is the modified instance, in order to take the value you need to add the [valueOf()](#valueOf) method at the end of the operation.
 ```JavaScript
 dec.add(77).valueOf()   // returns the new value
 ```
@@ -492,7 +492,7 @@ y.log("10", 2).valueOf();       // '8' in base 16
 ### `ln()`
 Returns a new BaseNumber whose value is the natural logarithm of the instance.
 
-The ln() is the inverse of the [`exp()`](README.md/#exp) function.
+The ln() is the inverse of the [`exp()`](#exp) function.
 ```JavaScript
 x = Base(1)
 x.ln().valueOf();             // '0' 
@@ -502,7 +502,7 @@ y.ln().valueOf();             // '4.ce176fb4d0...'
 ```
 ### `cos()`
 Returns a new BaseNumber whose value is the cosine of the instance.
-The operation would depend of the angle unit, see [`setAngle()`](README.md/#setAngle).
+The operation would depend of the angle unit, see [`setAngle()`](#setAngle).
 ```JavaScript
 x = Base(90)
 x.cos().valueOf();             // '0' 
@@ -512,7 +512,7 @@ y.cos().valueOf();             // '1'
 ```
 ### `sin()`
 Returns a new BaseNumber whose value is the sine of the instance.
-The operation would depend of the angle unit, see [`setAngle()`](README.md/#setAngle).
+The operation would depend of the angle unit, see [`setAngle()`](#setAngle).
 ```JavaScript
 x = Base(90)
 x.sin().valueOf();             // '1' 
@@ -522,7 +522,7 @@ y.sin().valueOf();             // '0'
 ```
 ### `tan()`
 Returns a new BaseNumber whose value is the tangent of the instance.
-The operation would depend of the angle unit, see [`setAngle()`](README.md/#setAngle).
+The operation would depend of the angle unit, see [`setAngle()`](#setAngle).
 ```JavaScript
 x = Base(90)
 x.tan().valueOf();             // 'NaN' 
@@ -543,35 +543,35 @@ y.fact().valueOf();             // '24'
 ```
 ## Chaining methods
 BaseNumber.js allows user to chain math and other operators that return a BaseNumber. The list of operators that can be chained is the following:
-- [`newValue()`)](README.md/#newValue)
-- [`round()`](README.md/#round)
-- [`trunc()`](README.md/#trunc)
-- [`clamp()`](README.md/#clamp)
-- [`abs()`](README.md/#abs)
-- [`neg()`](README.md/#neg)
-- [`floor()`](README.md/#floor)
-- [`ceil()`](README.md/#ceil)
-- [`toBase()`](README.md/#toBase)
-- [`toDec()`](README.md/#toDec)
-- [`toHex()`](README.md/#toHex)
-- [`toBin()`](README.md/#toBin)
-- [`toOct()`](README.md/#toOct)
-- [`add()`](README.md/#add)
-- [`subtract()`](README.md/#subtract)
-- [`multiply()`](README.md/#multiply)
-- [`divide()`](README.md/#divide)
-- [`pow()`](README.md/#pow)
-- [`root()`](README.md/#root)
-- [`sqrt()`](README.md/#sqrt)
-- [`cbrt()`](README.md/#cbrt)
-- [`exp()`](README.md/#exp)
-- [`log()`](README.md/#log)
-- [`ln()`](README.md/#ln)
-- [`cos()`](README.md/#cos)
-- [`sin()`](README.md/#sin)
-- [`tan()`](README.md/#tan)
-- [`fact()`](README.md/#fact)
-- [`clone()`](README.md/#clone)
+- [`newValue()`)](#newValue)
+- [`round()`](#round)
+- [`trunc()`](#trunc)
+- [`clamp()`](#clamp)
+- [`abs()`](#abs)
+- [`neg()`](#neg)
+- [`floor()`](#floor)
+- [`ceil()`](#ceil)
+- [`toBase()`](#toBase)
+- [`toDec()`](#toDec)
+- [`toHex()`](#toHex)
+- [`toBin()`](#toBin)
+- [`toOct()`](#toOct)
+- [`add()`](#add)
+- [`subtract()`](#subtract)
+- [`multiply()`](#multiply)
+- [`divide()`](#divide)
+- [`pow()`](#pow)
+- [`root()`](#root)
+- [`sqrt()`](#sqrt)
+- [`cbrt()`](#cbrt)
+- [`exp()`](#exp)
+- [`log()`](#log)
+- [`ln()`](#ln)
+- [`cos()`](#cos)
+- [`sin()`](#sin)
+- [`tan()`](#tan)
+- [`fact()`](#fact)
+- [`clone()`](#clone)
 
 E.g:
 ```JavaScript
@@ -692,7 +692,7 @@ y.isNaN()   // true
 z.isNaN()   // false
 ```
 ### `isFinite()`
-Returns true whether the instance is a finite value, else returns false. Non finite values are `NaN`, `Infinity` and `-Infinity`, see [Special values](README.md/#special-values) for more information:
+Returns true whether the instance is a finite value, else returns false. Non finite values are `NaN`, `Infinity` and `-Infinity`, see [Special values](#special-values) for more information:
 ```JavaScript
 x = Base("NaN", 8)
 y = Base(Infinity);
@@ -721,10 +721,10 @@ Set the number of decimals you want to reach in the operations. Take into accoun
 Base.setDecimals(50);
 ```
 ### `setAngle()`
-Set the angle unit for trigonometric operations. there are two possible units: `"grades"` and `"radians"`. By **default**, the value is set as `"grades"`:
+Set the angle unit for trigonometric operations. there are two possible units: `"degrees"` and `"radians"`. By **default**, the value is set as `"degrees"`:
 ```JavaScript
 
-Base.setAngle("grades");
+Base.setAngle("degrees");
 
 Base(90).cos().valueOf();        // 0
 
