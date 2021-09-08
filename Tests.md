@@ -1,4 +1,4 @@
-![basenumber.js](https://raw.githubusercontent.com/alexpalapine2003/BaseNumber/main/img/logo.png)
+![basenumber.js](https://github.com/alexpalapine2003/Basenumber.js/blob/gh-pages/resources/logo.png)
 ## Addition:
 ```Javascript
 //__Operation____________________________|___Time (ms)____
