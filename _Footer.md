@@ -1,0 +1,1 @@
+!(version)[https://github.com/alexpalapine2003/Basenumber.js/blob/gh-pages/resources/version.png]
