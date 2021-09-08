@@ -293,7 +293,8 @@ x.clamp(min, max).valueOf()    // '100'
 ### `toExponential()` / `toExp()`
 | Argument     | Type                     | Detail   |
 | ---          | ---                      | ---      | 
-| `precision`  | String / Number          | Optional |
+| `precision`  | Number          | Optional |
+
 Returns a string representing the value of the instance rounded in exponential notation. Specify the number of digit after comma as an argument `precision`. By default `precision` is equal to the number of digits that are necessary to represent the number accurately.
 ```JavaScript
 dec = Base(9876.54321)
