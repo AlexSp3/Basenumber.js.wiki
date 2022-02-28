@@ -41,7 +41,7 @@ const hex2 = Base("ff.e10e2", 16);   // equals to "ff.e10e2" in base 16, no scie
 const dec = Base("10e2");   // Error, number doesn´t match base
 ```
 ### `valueOf()`
-Returns an String that may contain letters and numbers, `0` is a signed number :
+Returns a String that may contain letters and numbers, where `0` is a signed number :
 ```JavaScript
 x = Base(-0);
 y = Base(0);
@@ -104,7 +104,7 @@ Base(0).sign()  // 0
 Base(-0).sign() // -0
 ```
 ### `newValue()`
-The `newValue` method allows user to modify the value of an instance. It takes two parameters, second is optional, and returns the same BaseNumber instance:
+The `newValue` method allows user to modify the value of an instance. It takes two parameters, second is optional, and returns the same BaseNumber instance modified:
 | Argument | Type                     | Detail   |
 | ---      | ---                      | ---      | 
 | `number` | BaseNumber / String / Number | Required |
@@ -112,7 +112,7 @@ The `newValue` method allows user to modify the value of an instance. It takes t
 ```JavaScript
 dec.newValue(number[, base]);
 ```
-The `number` argument can be either a string/number variable or another BaseNumber instance. In case it´s a BaseNumber instance, `base` parameter would be equal to the instance's `base`. E.g:
+The `number` argument can be either a String/Number or another BaseNumber instance. In case it´s a BaseNumber instance, `base` parameter would be equal to the argument's `base`. E.g:
 ```JavaScript
 dec.newValue(hex);  // base argument is by default hex.base()
 
@@ -141,7 +141,7 @@ dec.toBase(16).valueOf();  // returns "f" (15 in hexadecimal)
 ```
 If base parameter is omitted, number would be parsed in base **10** by default.
 ### `toDec()`
-Similar to `toBase()`, returns a value parsed in decimal base. It does modify the instance itself. It´s a way to improve code readlibility:
+Similar to `toBase()`, returns a value parsed in decimal base. It does not modify the instance itself. It´s a way to improve code readlibility:
 ```JavaScript
 hex = Base("f", 16);
 hex.toDec().valueOf();   // returns "15"
@@ -162,7 +162,7 @@ dec = Base(10.0625);
 dec.toBin().valueOf();       // returns "1010.0001"
 ```
 ### `trunc()`
-Returns a new BaseNumber only with the integer part, similar to `parseInt()`
+Returns a new BaseNumber only with the integer part, similar to Javascript native `parseInt()`
 ```JavaScript
 dec = Base(10.0625);
 dec.trunc().valueOf();       // returns "10"
@@ -178,7 +178,7 @@ dec.round(precision[, exclusive]);
 ```
 `precision` argument must be higher than 0 to avoid errors. If `precision` arg. is omitted, it would be **1** by default. `exclusive` argument allows user to decide how to round the middle number between 0 and the base. E.g: suppose a **base 9** number:
 
-The *4* digit is the middle number because base is an odd number (9), and the the possible symbols in the base are `[0, 1, 2, 3, (4), 5, 6, 7, 8]`.
+The *4* digit is the middle number because base is an odd number (9), and the allowed symbols in the base are `[0, 1, 2, 3, (4), 5, 6, 7, 8]`.
 ```JavaScript
 x = Base(10.04, 9);
 
@@ -194,7 +194,7 @@ x.round(1, true).valueOf();     // returns "10"
 | `precision` | Number  | Required |
 | `exclusive` | Boolean | Optional |
 
-Returns a string showing the number with `precision` decimals.
+Returns a String containing the number with `precision` decimals.
 ```JavaScript
 dec.toFixed(precision[, exclusive]);
 ```
@@ -214,7 +214,7 @@ x.toFixed(2);             // '4.54'
 | `precision` | Number  | Required |
 | `exclusive` | Boolean | Optional |
 
-Returns a string showing the number rounded with `precision` digits.
+Returns a String containing the number rounded with `precision` digits.
 ```JavaScript
 dec.toPrecision(precision[, exclusive]);
 ```
