@@ -3,7 +3,7 @@
 Let´s start creating our first BaseNumber. The constructor uses two arguments (last optional) to build the instance:
 | Argument | Type                         | Detail   |
 | ---      | ---                          | ---      | 
-| `number` | BaseNumber / String / Number | Required |
+| `number` | BaseNumber / String / Number / BigInt | Required |
 | `base`   | Number                       | Optional |
 ```JavaScript
 const dec = Base(10, 10);  // Base(number, base);
