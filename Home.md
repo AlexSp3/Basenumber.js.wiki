@@ -107,7 +107,7 @@ Base(-0).sign() // -0
 The `newValue` method allows user to modify the value of an instance. It takes two parameters, second is optional, and returns the same BaseNumber instance modified:
 | Argument | Type                     | Detail   |
 | ---      | ---                      | ---      | 
-| `number` | BaseNumber / String / Number | Required |
+| `number` | BaseNumber / String / Number / BigInt | Required |
 | `base`   | Number                   | Optional |
 ```JavaScript
 dec.newValue(number[, base]);
@@ -339,7 +339,7 @@ BaseNumber allows you to make math operations with normal variables or another B
 The addition method takes two arguments, last optional:
 | Argument     | Type                     | Detail   |
 | ---          | ---                      | ---      | 
-| `number`     | BaseNumber / String / Number | Required |
+| `number`     | BaseNumber / String / Number / BigInt | Required |
 | `base`       | Number                   | Optional |
 
 ```JavaScript
